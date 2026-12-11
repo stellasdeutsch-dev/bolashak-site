@@ -7,7 +7,7 @@ X-WR-CALNAME:Center for International Programs · Calendar
 X-WR-TIMEZONE:Asia/Almaty
 BEGIN:VEVENT
 UID:2026-04-13-b1f3052e-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20270101
 SUMMARY:Document Acceptance Has Started for the Bolashak and Research Inter
@@ -21,22 +21,8 @@ URL:https://stellasdeutsch-dev.github.io/bolashak-site/en/allnews/startoval
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-09-f723c23a-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:The "Ambassador of the Bolashak Programme" project is launching in 
- the new academic year!
-DESCRIPTION:💬 Interviews: until 9 October 2026.\n\nhttps://stellasdeutsc
- h-dev.github.io/bolashak-site/en/allnews/proekt-ambassador-programmy-bolas
- hak-zapuskaetsya-v-novom-uchebnom-godu
-URL:https://stellasdeutsch-dev.github.io/bolashak-site/en/allnews/proekt-am
- bassador-programmy-bolashak-zapuskaetsya-v-novom-uchebnom-godu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-16-b341c2a7-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:ANNOUNCEMENT. Bolashak International Scholarship
@@ -50,7 +36,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-16-4087687e-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Document Acceptance Has Started for the Bolashak and Research Inter
@@ -66,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-30-ae0f2852-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:ANNOUNCEMENT. "Research Internships" programme
@@ -80,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-30-229695c7-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Document Acceptance Has Started for the Bolashak and Research Inter
@@ -96,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-3d2444bf-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Kazakhstan's Universities Presented with the Opportunities of Inter
@@ -113,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-382e1ade-en@bolashak.gov.kz
-DTSTAMP:20261203T193919Z
+DTSTAMP:20261211T113028Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:The deadline for submitting documents to the "Research Internships"
